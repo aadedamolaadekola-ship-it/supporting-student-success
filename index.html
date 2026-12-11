@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supporting Student Success | A Leadership Brief for College Administrators</title>
+<meta name="description" content="An evidence-informed, multimodal advocacy website urging college leaders to make tutoring, advising, counseling, and mentoring easier to find, access, and use.">
+<style>
+:root{--navy:#10243a;--blue:#245b78;--teal:#2b817d;--gold:#e8b75a;--ink:#243342;--muted:#607080;--paper:#f5f7f8;--white:#fff;--line:#dce4e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.68 Georgia,serif}
+a{color:#155d7b;text-underline-offset:3px}a:hover{color:#0b344a}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip-link{position:absolute;left:-9999px;top:8px;background:#fff;color:#10243a;padding:10px 14px;z-index:10;border-radius:8px}
+.skip-link:focus{left:12px}
+.audio-download{display:inline-block;color:#f2c76d;font:700 14px Arial,sans-serif;margin-top:8px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{background:linear-gradient(120deg,#10243a,#1c5367);color:#fff;padding:22px max(6vw,22px) 76px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1120px;margin:auto;font:600 13px/1.4 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;flex-wrap:wrap;gap:14px}nav a{color:#eaf4f5;text-decoration:none;font-size:12px}
+.hero{max-width:1120px;margin:68px auto 0;display:grid;grid-template-columns:1.25fr .75fr;gap:45px;align-items:center}
+.eyebrow{color:#f2c76d;text-transform:uppercase;letter-spacing:.13em;font:700 12px Arial,sans-serif}
+h1,h2,h3{font-family:Arial,sans-serif;line-height:1.15}h1{font-size:clamp(38px,5vw,64px);letter-spacing:-.04em;margin:14px 0 20px}header p{font:19px/1.55 Arial,sans-serif;color:#e0eaee;max-width:700px}
+.hero-art{background:#ffffff12;border:1px solid #ffffff30;border-radius:22px;padding:20px}
+.btn{border:0;border-radius:999px;padding:12px 19px;background:var(--gold);color:#182c3d;font:bold 14px Arial,sans-serif;cursor:pointer;margin:10px 8px 0 0}
+.btn.secondary{background:#fff;color:var(--navy)}.btn:focus,a:focus{outline:3px solid var(--gold);outline-offset:3px}
+main{max-width:1000px;margin:-36px auto 60px;padding:0 22px;position:relative}
+section,.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:36px;margin:22px 0;box-shadow:0 7px 22px #17364a0a}
+h2{font-size:30px;color:var(--navy);margin:0 0 14px}h3{font-size:20px;color:var(--blue);margin:24px 0 8px}
+.kicker{font:700 12px Arial,sans-serif;color:var(--teal);letter-spacing:.12em;text-transform:uppercase}
+.lead{font-size:21px;line-height:1.55;color:#33495b}
+.callout{border-left:5px solid var(--gold);padding:16px 20px;background:#fff8e9;margin:22px 0;font-size:19px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:22px 0}
+.tile{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fbfcfd}
+.tile h3{margin:0 0 8px}.tile p{margin:0}
+.tag{display:inline-block;background:#e8f2f3;color:#1b5d62;border-radius:999px;padding:4px 10px;font:700 11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.visual{margin:24px 0;padding:20px;border-radius:16px;background:#f2f7f8;border:1px solid #dce8eb}
+.visual svg{width:100%;height:auto;display:block}
+.caption{font:13px/1.5 Arial,sans-serif;color:var(--muted);margin:10px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+.stat{background:var(--navy);color:#fff;border-radius:14px;padding:18px;text-align:center}
+.stat strong{display:block;font:700 34px Arial,sans-serif;color:#f2c76d}.stat span{font:13px/1.4 Arial,sans-serif}
+ol,ul{padding-left:24px}li{padding:4px 0}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:12px;text-align:left;vertical-align:top}th{font:700 13px Arial,sans-serif;color:var(--navy);background:#f1f5f6}
+.audio{background:#10243a;color:#fff;border-radius:16px;padding:22px;margin:20px 0}.audio p{margin:8px 0;color:#dce9ed}.audio button{background:#f2c76d;border:0;border-radius:999px;padding:11px 17px;font-weight:bold;cursor:pointer}
+footer{background:#10243a;color:#e3edf0;padding:35px max(6vw,22px);font:14px/1.6 Arial,sans-serif}footer a{color:#f2c76d}
+.refs li{padding:10px 0;overflow-wrap:anywhere}.small{font:14px/1.6 Arial,sans-serif;color:var(--muted)}
+@media(max-width:720px){.hero{grid-template-columns:1fr;margin-top:44px}.grid,.stats{grid-template-columns:1fr}section,.panel{padding:24px 20px}nav{display:flex;gap:10px 14px}header{padding-bottom:65px}.top{align-items:flex-start;flex-direction:column}}
+@media print{body{background:#fff}header{padding:25px}.hero{margin-top:20px}main{margin:0 auto}.btn,.audio button{display:none}section{box-shadow:none;break-inside:avoid}a{color:#123}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header>
+ <div class="top"><span>Student Success • Leadership Brief</span><nav aria-label="Main navigation">
+  <a href="#why">The issue</a><a href="#academic">Academic support</a><a href="#wellbeing">Well-being</a><a href="#evidence">Evidence</a><a href="#action">Action plan</a><a href="#sources">Sources</a>
+ </nav></div>
+ <div class="hero">
+  <div>
+   <div class="eyebrow">A practical case for college leaders</div>
+   <h1>Supporting Student Success</h1>
+   <p>Why colleges should make tutoring, advising, counseling, and mentoring easier to find, access, and use.</p>
+   <p><strong>Our message:</strong> Support services only make a difference when students can actually reach them.</p>
+   <button class="btn" onclick="document.querySelector('#action').scrollIntoView()">Explore the recommendations ↓</button>
+   <button class="btn secondary" onclick="readBrief()">▶ Listen to the audio brief</button>
+  </div>
+  <div class="hero-art" role="img" aria-label="Illustration of a student connecting with college support staff">
+   <svg viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg">
+    <rect x="12" y="12" width="416" height="276" rx="20" fill="#eaf3f3"/>
+    <circle cx="110" cy="91" r="36" fill="#e8b75a"/><path d="M54 242c4-66 27-95 56-95s52 29 56 95" fill="#245b78"/>
+    <circle cx="300" cy="91" r="36" fill="#c78b69"/><path d="M244 242c4-66 27-95 56-95s52 29 56 95" fill="#2b817d"/>
+    <rect x="158" y="75" width="124" height="86" rx="12" fill="#fff" stroke="#245b78" stroke-width="4"/>
+    <path d="M177 99h86M177 118h68M177 137h48" stroke="#2b817d" stroke-width="6" stroke-linecap="round"/>
+    <path d="M142 185c31-23 53-26 78-26M298 185c-31-23-53-26-78-26" stroke="#e8b75a" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="220" cy="205" r="22" fill="#e8b75a"/><path d="M210 205l7 7 14-17" fill="none" stroke="#10243a" stroke-width="4" stroke-linecap="round"/>
+    <text x="220" y="270" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#10243a">A connected support system</text>
+   </svg>
+  </div>
+ </div>
+</header>
+<main id="main-content">
+<section id="why">
+ <div class="kicker">01 • The issue</div><h2>Students need more than classroom instruction</h2>
+ <p class="lead">College students are working toward degrees while also managing deadlines, work, family responsibilities, finances, and personal challenges. When a student has trouble, the problem may not be a lack of effort. The student may not know where to go, may feel uncomfortable asking for help, or may not be able to get an appointment soon enough.</p>
+ <p>Colleges often have tutoring, academic advising, counseling, and other services. But having a service listed on a website does not guarantee that students know it exists or can use it. A student who has to search several offices, repeat the same story, or wait too long may give up before receiving help.</p>
+ <div class="callout"><strong>The central argument:</strong> College leaders should make student support visible, welcoming, connected, and proactive—not simply available on paper.</div>
+ <h3>What does student retention mean?</h3>
+ <p><strong>Student retention</strong> means an institution’s ability to keep students enrolled from one term or year to the next and help them continue toward completing a credential or degree. Retention is not only a number on a report. It represents students being able to keep moving toward goals they have worked hard to reach.</p>
+ <div class="visual">
+  <svg viewBox="0 0 760 190" role="img" aria-label="A pathway showing a student moving from enrollment through support to progress and graduation">
+   <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#2b817d"/></marker></defs>
+   <path d="M100 82H660" stroke="#2b817d" stroke-width="6" stroke-linecap="round" marker-end="url(#arr)"/>
+   <g font-family="Arial" text-anchor="middle"><g><circle cx="105" cy="82" r="36" fill="#e8b75a"/><text x="105" y="88" font-size="21" fill="#10243a">1</text><text x="105" y="145" font-size="16" font-weight="bold" fill="#10243a">Enroll</text></g><g><circle cx="285" cy="82" r="36" fill="#245b78"/><text x="285" y="88" font-size="21" fill="white">2</text><text x="285" y="145" font-size="16" font-weight="bold" fill="#10243a">Find support</text></g><g><circle cx="475" cy="82" r="36" fill="#2b817d"/><text x="475" y="88" font-size="21" fill="white">3</text><text x="475" y="145" font-size="16" font-weight="bold" fill="#10243a">Stay on track</text></g><g><circle cx="655" cy="82" r="36" fill="#e8b75a"/><text x="655" y="88" font-size="21" fill="#10243a">4</text><text x="655" y="145" font-size="16" font-weight="bold" fill="#10243a">Complete</text></g></g>
+  </svg>
+  <p class="caption">Visual: A simplified student-success pathway. Support is the bridge between encountering a challenge and continuing toward a goal.</p>
+ </div>
+ <div class="callout" aria-label="Illustrative student experience">
+  <strong>Consider a student experience:</strong> Imagine a first-year student who works evening shifts, is falling behind in a required course, and is unsure whether tutoring is free. The student visits several college webpages, cannot tell which office to contact, and decides to wait. By the time the student asks for help, the problem has become harder to manage. This is an illustrative scenario, not a documented individual case. It shows why clear information and early, welcoming contact matter.
+ </div>
+ <p>This example adds a human perspective to the research. A missed appointment or an unfinished assignment can represent a student who is balancing several responsibilities—not simply someone who does not care. A clear referral, a quick check-in, or an easy-to-find tutoring link may remove one barrier at the moment it matters.</p>
+ <p>For college managers, the important question is not just, “Do we offer support?” It is also, “Can students find it, trust it, and receive it at the time they need it?”</p>
+</section>
+
+<section id="academic">
+ <div class="kicker">02 • Academic support</div><h2>Make academic help easy to reach</h2>
+ <p>Academic support includes tutoring, writing help, study-skills assistance, and advising. Tutoring can help a student understand a difficult subject before small misunderstandings turn into missed assignments or failing grades. Advising helps students choose courses, understand program requirements, plan transfer or career steps, and make decisions that keep them moving toward graduation.</p>
+ <div class="grid">
+  <div class="tile"><span class="tag">Tutoring</span><h3>Help with the course—not judgment</h3><p>Offer in-person and online appointments, drop-in hours, and clear information about which subjects are covered. Make it normal to ask questions before a student falls behind.</p></div>
+  <div class="tile"><span class="tag">Advising</span><h3>A plan students can understand</h3><p>Give students an assigned point of contact, a clear academic plan, and regular check-ins—not just a quick meeting when registration opens.</p></div>
+ </div>
+ <p>The Community College Research Center (CCRC) explains that advising and tutoring can help students work through academic challenges and make progress toward a credential or transfer. Its 2021 fact sheet also reports that advising caseloads can reach 1,200 students per advisor, while the average community college student meets with an advisor only once or twice during the academic year (Community College Research Center [CCRC], 2021). These findings point to an access problem: students cannot receive consistent guidance if staff have too many students to support.</p>
+ <p>Leaders should review wait times, appointment availability, tutoring coverage, and the number of students assigned to each advisor. If a service is consistently full, the college should consider additional staffing, expanded hours, group workshops, or trained peer tutors.</p>
+</section>
+
+<section id="wellbeing">
+ <div class="kicker">03 • Personal support and well-being</div><h2>Support the person, not only the student ID</h2>
+ <p>Academic performance can be affected by issues outside the classroom. Stress, anxiety, financial pressure, family responsibilities, and feeling disconnected can make it harder to concentrate, attend class, or complete assignments. Colleges cannot solve every personal problem, but they can make it easier for students to ask for help and connect with the right resource.</p>
+ <div class="grid">
+  <div class="tile"><span class="tag">Counseling</span><h3>A welcoming place to talk</h3><p>Explain what counseling offers, how confidentiality works, how to make an appointment, and where students can get urgent help. Use respectful language that does not make students feel embarrassed.</p></div>
+  <div class="tile"><span class="tag">Mentoring</span><h3>Someone who checks in</h3><p>Peer and staff mentors can help students feel connected, learn how college works, set goals, and identify services before a challenge becomes a crisis.</p></div>
+ </div>
+ <p>A 2025 study by Lei, Li, and Zhang examined 752 university students at Xi’an Peihua University in China. The researchers found relationships among mental-health literacy, psychological resilience, and anxiety; resilience played a mediating role, and physical exercise affected parts of the relationship (Lei et al., 2025). This study does not prove that a particular counseling program will increase retention, and it was conducted at one university in China. However, it supports an important point: student well-being is connected to students’ experiences, and colleges should not treat academic support as the only kind of support that matters.</p>
+ <p><strong>Psychological resilience</strong> means the ability to cope with stress and recover or adapt when challenges happen. Colleges can encourage resilience by helping students understand mental-health resources, build supportive relationships, and access healthy activities. Support should never suggest that students are responsible for overcoming every barrier alone; institutions also need to address barriers in their own systems.</p>
+</section>
+
+<section id="evidence">
+ <div class="kicker">04 • What the research shows</div><h2>Evidence points toward connected, proactive support</h2>
+ <p>Research is most useful when it helps leaders decide what to improve. Three sources from this project offer different kinds of evidence.</p>
+ <h3>1. A college-wide approach can make a difference</h3>
+ <p>Kelly Field’s 2018 report describes how Southern Utah University responded after its first-year retention rate declined. The university developed a broader first-year experience that included financial support, stronger advising, earlier identification of struggling students, a focus on belonging, and peer mentoring. The report explains that by 2015, before the new approach was introduced, only 64% of freshmen were returning for their sophomore year (Field, 2018). The lesson is not that one service fixes retention. It is that colleges can respond by connecting several forms of support.</p>
+ <h3>2. Intensive support programs show promising outcomes</h3>
+ <p>The CCRC fact sheet summarizes a rigorous evaluation of the City University of New York’s Accelerated Study in Associate Programs (ASAP). ASAP combines academic, personal, and financial support, including personalized advising and career counseling. The evaluation estimated increases of 18 percentage points in three-year graduation rates and 10 percentage points in six-year graduation rates for participants (CCRC, 2021).</p>
+ <div class="visual">
+  <h3 style="margin-top:0">Reported ASAP graduation-rate impact</h3>
+  <svg viewBox="0 0 760 250" role="img" aria-label="Bar chart showing estimated increases of 18 percentage points for three-year graduation and 10 percentage points for six-year graduation">
+   <g font-family="Arial" fill="#243342"><text x="12" y="56" font-size="17" font-weight="bold">3-year graduation</text><text x="12" y="147" font-size="17" font-weight="bold">6-year graduation</text></g>
+   <rect x="210" y="28" width="450" height="42" rx="8" fill="#e2eaed"/><rect x="210" y="28" width="405" height="42" rx="8" fill="#2b817d"/><text x="630" y="57" font-family="Arial" font-size="22" font-weight="bold" fill="#10243a">+18 pp</text>
+   <rect x="210" y="119" width="450" height="42" rx="8" fill="#e2eaed"/><rect x="210" y="119" width="225" height="42" rx="8" fill="#245b78"/><text x="450" y="148" font-family="Arial" font-size="22" font-weight="bold" fill="#10243a">+10 pp</text>
+   <text x="210" y="204" font-family="Arial" font-size="13" fill="#607080">0</text><text x="660" y="204" text-anchor="end" font-family="Arial" font-size="13" fill="#607080">20 percentage points</text>
+   <path d="M210 177V184M435 177V184M660 177V184" stroke="#607080"/>
+  </svg>
+  <p class="caption">Source: CCRC (2021), summarizing the evaluation of CUNY’s ASAP program. “Percentage points” describes the size of the reported increase, not a percent increase in the original rate. The bars show the reported 18- and 10-point effects on a common 0–20 scale.</p>
+ </div>
+ <p>This example is useful because it shows the value of a coordinated package rather than one isolated service. It does not mean every college can copy ASAP exactly; costs, student populations, and local resources differ. But it gives leaders evidence that sustained, connected support is worth serious consideration.</p>
+ <h3>3. Mental well-being belongs in the student-success conversation</h3>
+ <p>The Lei et al. study adds a well-being perspective. Because it is based on survey data from one Chinese university, it should not be treated as proof about every U.S. community college. It does, however, support the need to consider mental-health literacy and resilience alongside academic services. Together, these sources suggest that students benefit when colleges address academic and nonacademic needs in a coordinated way.</p>
+ <div class="callout"><strong>What the evidence means for leaders:</strong> Student success is not one office’s responsibility. Advising, tutoring, counseling, mentoring, and basic-needs resources should work together.</div>
+</section>
+
+<section id="action">
+ <div class="kicker">05 • Recommendations</div><h2>Five practical changes college leaders can make</h2>
+ <p>Colleges do not need to wait for a complete redesign to make support easier to use. The following steps can be started, measured, and improved over time.</p>
+ <ol>
+  <li><strong>Create one clear support-services page.</strong> Put tutoring, advising, counseling, mentoring, financial aid, food support, accessibility services, and emergency resources in one easy-to-find place. Include plain-language descriptions, eligibility details, hours, locations, and direct appointment links.</li>
+  <li><strong>Reach out before students disappear.</strong> Use early alerts such as missed classes or repeated incomplete work as a reason for a supportive check-in—not as a punishment. Ask what is getting in the way and connect the student to a person who can help.</li>
+  <li><strong>Connect departments.</strong> Build a simple referral process so students do not have to explain the same situation repeatedly or figure out which office owns the problem. With appropriate privacy protections and student consent, staff should know how to make warm referrals.</li>
+  <li><strong>Make services welcoming and flexible.</strong> Offer online and in-person appointments, evening availability where possible, drop-in hours, peer mentors, and clear explanations of confidentiality. Train staff to respond respectfully and without judgment.</li>
+  <li><strong>Measure whether students can actually access help.</strong> Track awareness, appointment wait times, missed appointments, referral completion, student feedback, and outcomes such as persistence and course completion. Review results by student group to identify unequal access, while protecting student privacy.</li>
+ </ol>
+ <h3>A simple 90-day starting plan</h3>
+ <table><thead><tr><th>Time</th><th>Action</th><th>What to check</th></tr></thead><tbody>
+ <tr><td>Days 1–30</td><td>Ask students and staff where the current process is confusing. Review service webpages and wait times.</td><td>Top access barriers; missing or hard-to-find information.</td></tr>
+ <tr><td>Days 31–60</td><td>Build a central support page and a warm-referral process. Pilot proactive check-ins in one program.</td><td>Page visits, referral completion, student response, appointment availability.</td></tr>
+ <tr><td>Days 61–90</td><td>Collect feedback, review early results, and identify staffing or scheduling gaps.</td><td>What improved, what remains difficult, and what resources are needed next.</td></tr>
+ </tbody></table>
+ <p>These steps are realistic starting points, not a promise that retention will automatically increase. Leaders should compare results over time and adjust the plan based on student feedback and local evidence.</p>
+ <div class="callout"><strong>The request:</strong> Make student support a visible institutional priority. Fund it, connect it, explain it clearly, and check whether students can use it.</div>
+</section>
+
+<section id="audio">
+ <div class="kicker">Audio • Listen or read</div><h2>A short message for college leaders</h2>
+ <div class="audio">
+  <p>Listen to the recorded audio brief, or use the browser voice option if the audio file does not play on your device. A full transcript is provided below.</p>
+  <audio controls preload="metadata" style="display:block;width:100%;margin:14px 0">
+   <source src="student_success_audio_brief.mp3" type="audio/mpeg">
+   Your browser does not support the audio player. Use the transcript below or the browser voice option.
+  </audio>
+  <a class="audio-download" href="student_success_audio_brief.mp3" download>Download the audio brief (MP3)</a>
+  <div style="margin-top:16px">
+   <button onclick="readBrief()">▶ Use browser voice</button>
+   <button onclick="stopBrief()" style="margin-left:8px;background:#fff;color:#10243a">■ Stop browser voice</button>
+  </div>
+  <p id="audioStatus" aria-live="polite">Audio brief is ready.</p>
+ </div>
+ <details><summary><strong>Read the audio transcript</strong></summary>
+ <p>College leaders, student success depends on more than what happens in the classroom. Students may need tutoring, academic advising, counseling, or a mentor. But a service only helps when students know it exists, can reach it, and feel comfortable asking for help.</p>
+ <p>Research from the Community College Research Center shows that advising caseloads can be very high, and many students meet with an advisor only once or twice in an academic year. The CCRC also reports that a rigorous evaluation of CUNY’s ASAP program found higher graduation rates when students received connected academic, personal, and financial support.</p>
+ <p>My recommendation is straightforward: create one clear support-services page, reach out early when students struggle, connect departments, make appointments flexible, and measure whether students can actually access help. Support should be welcoming, proactive, and available before a problem becomes a crisis.</p>
+ <p>Students are not just trying to pass a class. They are working toward a future. Colleges can help them stay on that path by making support easy to find and easier to use.</p>
+ </details>
+</section>
+
+<section id="sources">
+ <div class="kicker">References • APA style</div><h2>Sources and further reading</h2>
+ <p>The research below supports the claims and recommendations in this project. The student mental-health study is described with its sample and limitations so its findings are not overstated.</p>
+ <ol class="refs">
+  <li>Community College Research Center. (2021, July). <em>Advising and student supports at community colleges</em> [Policy fact sheet]. Teachers College, Columbia University. <a href="https://ccrc.tc.columbia.edu/publications/advising-student-supports-community-colleges.html" target="_blank" rel="noopener">https://ccrc.tc.columbia.edu/publications/advising-student-supports-community-colleges.html</a></li>
+  <li>Field, K. (2018, June 26). <em>A third of your freshmen disappear. How can you keep them?</em> Association for Psychological Science. <a href="https://www.psychologicalscience.org/news/a-third-of-your-freshmen-disappear-how-can-you-keep-them.html" target="_blank" rel="noopener">https://www.psychologicalscience.org/news/a-third-of-your-freshmen-disappear-how-can-you-keep-them.html</a></li>
+  <li>Lei, G., Li, L., &amp; Zhang, L. (2025). Mental health literacy and anxiety in college students: Mediating role of psychological resilience and moderating role of physical exercise. <em>Scientific Reports, 15</em>, Article 35340. <a href="https://doi.org/10.1038/s41598-025-19381-0" target="_blank" rel="noopener">https://doi.org/10.1038/s41598-025-19381-0</a></li>
+ </ol>
+ <h3>Examples that informed the website design</h3>
+ <p>These college webpages were reviewed as examples of how institutions organize and present student services. They are included as design examples, not as evidence for the research findings above.</p>
+ <ul class="refs">
+  <li>Montgomery County Community College. (n.d.). <em>Student Success Center</em>. <a href="https://www.mc3.edu/choosing-montco/resources-for-students/student-success-center" target="_blank" rel="noopener">https://www.mc3.edu/choosing-montco/resources-for-students/student-success-center</a></li>
+  <li>Prince George’s Community College. (n.d.). <em>Services and support</em>. <a href="https://www.pgcc.edu/student-life-support-services/services-and-support/" target="_blank" rel="noopener">https://www.pgcc.edu/student-life-support-services/services-and-support/</a></li>
+ </ul>
+ <p class="small"><strong>Visual and audio credits:</strong> The student-support illustration, student-success pathway, and ASAP bar chart were created for this project. The chart is an original visual summary of the estimates reported by CCRC (2021); it is not a separate study. The MP3 narration was generated for this project, and the browser-voice option uses the device’s built-in text-to-speech feature.</p>
+</section>
+</main>
+<footer>
+ <strong>Supporting Student Success</strong><br>
+ A multimodal advocacy website for college administrators and student-support leaders.<br>
+ Prepared by Adedamola Adekola • ENGL 121 • Unit 4 composition project. The purpose is to encourage colleges to make support services easier to find, access, and use.
+</footer>
+<script>
+const narration = `College leaders, student success depends on more than what happens in the classroom. Students may need tutoring, academic advising, counseling, or a mentor. But a service only helps when students know it exists, can reach it, and feel comfortable asking for help. Research from the Community College Research Center shows that advising caseloads can be very high, and many students meet with an advisor only once or twice in an academic year. The CCRC also reports that a rigorous evaluation of CUNY’s ASAP program found higher graduation rates when students received connected academic, personal, and financial support. My recommendation is straightforward: create one clear support-services page, reach out early when students struggle, connect departments, make appointments flexible, and measure whether students can actually access help. Support should be welcoming, proactive, and available before a problem becomes a crisis. Students are not just trying to pass a class. They are working toward a future. Colleges can help them stay on that path by making support easy to find and easier to use.`;
+function readBrief(){
+ if(!('speechSynthesis' in window)){document.getElementById('audioStatus').textContent='Text-to-speech is not supported in this browser. Please use the MP3 player or transcript below.';return;}
+ speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(narration);u.rate=0.95;u.onstart=()=>document.getElementById('audioStatus').textContent='Audio is playing.';u.onend=()=>document.getElementById('audioStatus').textContent='Audio finished.';speechSynthesis.speak(u);
+}
+function stopBrief(){if('speechSynthesis' in window)speechSynthesis.cancel();document.getElementById('audioStatus').textContent='Audio stopped.';}
+</script>
+</body></html>
